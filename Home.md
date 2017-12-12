@@ -9,7 +9,7 @@ As the industry moves to the next phase of distributed ledger technology and blo
 
 ResQCoin [RSQ] can be exchanged for Ethers. It enables the general public and other businesses to utilize the OpenAVN platform and its services.
 
-> Why Ethereum?
+# **Why Ethereum?**
 
 Ethereum is a decentralized platform that runs smart contracts: applications that run exactly as programmed without any possibility of downtime, censorship, fraud or third party interference.
 
