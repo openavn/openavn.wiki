@@ -1,7 +1,7 @@
 # OpenAVN - Open Anti-Virus Network
-** Protect, Block, and Prevent. Crowdsourced Realtime Malware Protection based on Ethereum Blockchain ***
+Protect, Block, and Prevent. Crowdsourced Realtime Malware Protection powered by Blockchain.
 
-# **What is OpenAVN? **
+# What is OpenAVN?
 
 As the industry moves to the next phase of distributed ledger technology and blockchain adoption, enterprises will see a shift in the business processes, operating model and security. OpenAVN aims to blanket the entire digital space with a trust chain that will pave the way to next generation anti-virus and anti-malware/vulnerability detection utilities.
 
