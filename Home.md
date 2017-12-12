@@ -1,4 +1,4 @@
-# OpenAVN   [![Open Source Love](https://badges.frapsoft.com/os/v2/open-source-150x25.png?v=103)](https://openavn.org) 
+# OpenAVN - Open Anti-Virus Network
 ** Protect, Block, and Prevent. Crowdsourced Realtime Malware Protection based on Ethereum Blockchain ***
 
 # **What is OpenAVN? **
